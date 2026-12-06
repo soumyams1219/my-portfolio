@@ -1,0 +1,83 @@
+1. Inspect my existing HTML portfolio. Create external CSS for navigation, hero, about, skills cards
+and footer. Use Flexbox, spacing, accessible colors and a mobile media query. Preserve HTML
+where possible; explain changes, use no frameworks or JavaScript, and verify desktop and mobile
+output.
+
+2. Inspect my existing `index.html` and `styles.css` files and redesign my personal portfolio to look modern, professional, clean, and visually attractive.
+
+Design requirements:
+- Use a modern color palette with navy blue, white, and subtle accent colors.
+- Improve the hero section with a name, professional tagline, profile photo.
+- Improve the About Me section with readable typography and balanced spacing.
+- Display technical skills as attractive badges or cards.
+- Display my three existing projects in a professional card layout with consistent spacing.
+- Improve the Contact section and contact form.
+- Add subtle hover effects and smooth visual transitions.
+- Use Flexbox and CSS Grid.
+- Make the layout fully responsive for desktop, tablet, and mobile screens.
+
+Important instructions:
+- Preserve all my existing text, personal details, project names, URLs, email address, and image paths.
+- Do not remove any existing sections or functionality.
+- Keep HTML, CSS separate. Do not add JavaScript or external frameworks.
+- Use only HTML5 and CSS3.
+- Update the existing `styles.css` file.
+
+3. Improve the hero section of my portfolio.
+
+Requirements:
+- Display my professional tagline clearly.
+- Position my profile image attractively.
+- Use a modern layout with balanced spacing.
+- Add a subtle background gradient or decorative design using CSS.
+- Make the hero section responsive on mobile devices.
+- Maintain good text contrast and accessibility.
+
+Do not change my personal information or image path. Modify only the necessary HTML and CSS.
+
+4. Improve the Skills and Projects sections of my portfolio.
+
+For the Skills section:
+- Display skills as modern badges or cards.
+- Use consistent colors, padding, spacing, and rounded corners.
+- Arrange the skills using Flexbox or CSS Grid.
+
+For the Projects section:
+- Display my three existing projects in attractive, consistent cards.
+- Improve card spacing, borders, shadows, and typography.
+- Add subtle hover animations when the user moves the mouse over a project card.
+- Make the cards responsive on desktop and mobile.
+
+Preserve all existing skill names, project descriptions, and project links. Do not invent additional skills or projects.
+
+5. Review my portfolio on desktop, tablet, and mobile screen sizes.
+
+Please:
+- Fix any horizontal scrolling or overflowing elements.
+- Make the navigation easy to use on small screens.
+- Ensure project cards and skill badges fit mobile screens.
+- Improve spacing, font sizes, and image sizing.
+- Ensure form fields and buttons are easy to use on mobile.
+- Maintain accessible color contrast and visible keyboard focus indicators.
+- Respect the prefers-reduced-motion setting.
+
+Use CSS media queries. Do not introduce JavaScript or frameworks.
+
+Preserve all existing content and functionality. 
+
+6. Perform a final quality check of my personal portfolio.
+
+Check:
+1. All navigation links work correctly.
+2. All three project links are preserved.
+3. The profile image loads correctly.
+4. The contact email link is correct.
+5. The contact form labels and fields are accessible.
+6. The page looks good on desktop and mobile.
+7. The HTML and CSS are clean and maintainable.
+
+Do not remove or replace my existing content. Fix issues and explain the changes.
+
+7. Redesign my portfolio page using HTML, CSS, and JavaScript, using https://rohit-kaushik.vercel.app/ as a design reference while preserving my existing content and details.
+
+8. Make the contact form functional so that submitted form data is stored in Google Sheets.
