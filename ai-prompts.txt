@@ -81,3 +81,62 @@ Do not remove or replace my existing content. Fix issues and explain the changes
 7. Redesign my portfolio page using HTML, CSS, and JavaScript, using https://rohit-kaushik.vercel.app/ as a design reference while preserving my existing content and details.
 
 8. Make the contact form functional so that submitted form data is stored in Google Sheets.
+9. Remove extra space from top and bottom of my name in index.html and make my photo little bigger. and add some content
+
+10. Redesign my existing personal portfolio website with modern design improvements. 
+Preserve my existing content, project information, personal details, and working functionality.
+Maintain the existing dark theme, but make it more elegant, modern, and professional.
+Improve typography, spacing, alignment, and visual hierarchy.
+Use a clean, minimal, premium developer portfolio aesthetic.
+Reduce excessive glow, blur, and decorative effects where necessary.
+Use consistent card designs, border radius, shadows, and hover effects.
+Avoid an overly crowded or flashy appearance.
+
+11.Improve the navigation bar with a clean, modern appearance.
+Keep all existing navigation links and mobile menu functionality.
+Improve the hero section layout and text alignment.
+Make my name and professional title visually prominent.
+Keep my existing profile photo, but maintain a compact, properly proportioned frame.
+Improve the spacing between the profile image, introduction, buttons, and social links.
+Make the View Work and Contact Me buttons more attractive.
+
+12.Improve the About Me card layout and readability.
+Make the content easier to scan.
+Improve the cards with consistent spacing and alignment.
+Preserve my existing professional information.
+
+13.Improve the skill cards and technology badges.
+Use a clean, organized layout.
+Keep the existing skill categories and filtering functionality.
+Add subtle hover effects.
+
+14.Improve project cards with a professional portfolio-style design.
+Make project titles, descriptions, and action links clearer.
+Maintain consistent card heights, spacing, and alignment.
+Preserve all existing project names, descriptions, and GitHub/website URLs.
+
+15.Improve the contact section layout and form styling.
+Make input fields, buttons, and validation messages visually consistent.
+Keep the existing contact details and social links.
+Preserve the existing Google Sheets contact form integration.
+Improve the footer appearance and spacing.
+
+16.Verify and improve the layout for:
+Mobile: 360px 
+Tablet: 768px
+Desktop: 1280px 
+No horizontal scrolling.
+No overlapping elements.
+Proper image sizing.
+Well-aligned project and skill cards.
+
+17.Do not remove, break, or replace any existing JavaScript functionality.
+Preserve:
+Mobile navigation toggle.
+Copy email button.
+Toast notifications.
+Contact form validation.
+Google Sheets submission through the existing Google Apps Script Web App URL.
+Email fallback when contact form submission fails.
+Accessibility features and keyboard navigation.
+Do not change the Google Apps Script URL or contact form submission logic.
